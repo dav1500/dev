@@ -1,0 +1,114 @@
+# Fedora Toolbx - environnement de developpement C/C++
+ARG FEDORA_RELEASE=44
+FROM registry.fedoraproject.org/fedora-toolbox:${FEDORA_RELEASE}
+
+RUN dnf upgrade --refresh -y && \
+    dnf install -y \
+        android-tools \
+        arm-none-eabi-binutils-cs \
+        arm-none-eabi-gcc-cs \
+        arm-none-eabi-gcc-cs-c++ \
+        arm-none-eabi-newlib \
+        autoconf automake \
+        avr-binutils \
+        avr-gcc avr-gcc-c++ \
+        avr-libc avrdude \
+        bear \
+        binutils binutils-devel binutils-gprofng \
+        blas-devel \
+        boost boost-devel boost-program-options \
+        bpftrace \
+        can-utils \
+        catch-devel \
+        ccache \
+        clang clang-analyzer clang-tools-extra \
+        cmake \
+        compiler-rt \
+        cppcheck \
+        dfu-util \
+        doxygen \
+        eigen3-devel \
+        elfutils elfutils-devel \
+        expat-devel \
+        fftw-devel \
+        fontconfig-devel freetype-devel \
+        freeglut-devel glew-devel \
+        gcc gcc-c++ gcc-gfortran \
+        gcovr \
+        gdb gdb-gdbserver \
+        git git-lfs \
+        glibc-devel \
+        glibc-langpack-en glibc-locale-source \
+        gmock-devel \
+        gmp-devel \
+        google-benchmark-devel \
+        graphviz \
+        gsl-devel \
+        gtest-devel \
+        hdf5-devel \
+        i2c-tools \
+        julia julia-doc \
+        langpacks-fr \
+        lapack-devel \
+        lcov \
+        libasan \
+        libcmocka-devel \
+        libcurl-devel libffi-devel \
+        libgpiod-devel libgpiod-utils \
+        libi2c-devel \
+        liblsan \
+        libmpc-devel \
+        libomp-devel \
+        libserialport-devel \
+        libstdc++-devel \
+        libtirpc-devel \
+        libtool \
+        libtsan libubsan \
+        libusb1-devel \
+        libvirt-devel \
+        libxcrypt-compat \
+        libxml2-devel \
+        libXi-devel libXinerama-devel libXrandr-devel \
+        lld lldb llvm llvm-devel \
+        ltrace \
+        make \
+        man-pages \
+        matio-devel \
+        meld \
+        mesa-libGL-devel mesa-libGLU-devel \
+        meson \
+        mock \
+        mpfr-devel \
+        nasm \
+        ncurses-devel \
+        net-tools \
+        ninja-build \
+        openblas-devel \
+        openocd \
+        openssl-devel \
+        pass \
+        patch \
+        pciutils usbutils \
+        pcre2-devel \
+        perf \
+        perl \
+        php php-devel \
+        picocom \
+        pkgconf-pkg-config \
+        pulseview \
+        python3-devel python3-pip \
+        ripgrep \
+        rpm-build rpmdevtools \
+        rr \
+        ruby \
+        shellcheck \
+        sigrok-cli \
+        stlink \
+        strace \
+        suitesparse-devel \
+        tbb-devel \
+        texlive texstudio \
+        valgrind \
+        z3 z3-devel \
+        zlib-devel \
+    && dnf clean all
