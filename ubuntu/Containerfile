@@ -1,0 +1,132 @@
+# Ubuntu Toolbx - environnement de developpement C/C++
+ARG UBUNTU_RELEASE=24.04
+FROM quay.io/toolbx/ubuntu-toolbox:${UBUNTU_RELEASE}
+
+RUN apt-get update && \
+    DEBIAN_FRONTEND=noninteractive apt-get install -y \
+        adb fastboot \
+        autoconf automake \
+        avr-libc avrdude \
+        bear \
+        binutils binutils-dev \
+        binutils-arm-none-eabi binutils-avr \
+        bpftrace \
+        build-essential \
+        ca-certificates \
+        can-utils \
+        catch2 \
+        ccache \
+        clang clang-format clang-tidy clang-tools clangd \
+        cmake \
+        cppcheck \
+        curl wget \
+        debhelper devscripts \
+        dfu-util \
+        diffutils \
+        doxygen graphviz \
+        dpkg-dev \
+        elfutils \
+        fakeroot \
+        gcc-arm-none-eabi gcc-avr \
+        gcovr \
+        gdb gdb-multiarch gdbserver \
+        gfortran \
+        git git-lfs \
+        gpg \
+        gpiod \
+        i2c-tools \
+        language-pack-en language-pack-fr \
+        lcov \
+        libasan8 \
+        libbenchmark-dev \
+        libblas-dev \
+        libboost-all-dev \
+        libc6-dev \
+        libc++-dev libc++abi-dev \
+        libclang-dev libclang-rt-dev \
+        libcmocka-dev \
+        libcrypt-dev \
+        libcurl4-openssl-dev \
+        libdw-dev \
+        libeigen3-dev \
+        libelf-dev \
+        libexpat1-dev \
+        libffi-dev \
+        libfftw3-dev \
+        libfontconfig1-dev libfreetype-dev \
+        libgl-dev libegl-dev \
+        libglib2.0-dev \
+        libglew-dev \
+        libglu1-mesa-dev libglut-dev \
+        libgmock-dev \
+        libgmp-dev \
+        libgpiod-dev \
+        libgsl-dev \
+        libgtest-dev \
+        libhdf5-dev \
+        libi2c-dev \
+        liblapack-dev \
+        liblsan0 \
+        libmatio-dev \
+        libmpc-dev libmpfr-dev \
+        libncurses-dev \
+        libnewlib-arm-none-eabi \
+        libomp-dev \
+        libopenblas-dev \
+        libpcre2-dev \
+        librdmacm-dev \
+        libserialport-dev \
+        libsigrok-dev \
+        libssl-dev \
+        libstdc++-arm-none-eabi-dev \
+        libstdc++-arm-none-eabi-newlib \
+        libsuitesparse-dev \
+        libsystemd-dev \
+        libtbb-dev \
+        libtirpc-dev \
+        libtool \
+        libtsan2 libubsan1 \
+        libudev-dev \
+        libusb-1.0-0-dev \
+        libvirt-dev \
+        libx11-dev \
+        libxml2-dev \
+        libxrandr-dev libxinerama-dev libxi-dev \
+        libz3-dev \
+        lintian \
+        lld lldb llvm llvm-dev \
+        locales locales-all \
+        ltrace \
+        make \
+        man-db manpages manpages-dev \
+        meld \
+        mesa-common-dev mesa-utils \
+        meson \
+        nasm \
+        net-tools \
+        ninja-build \
+        openocd \
+        pass \
+        patch \
+        pciutils usbutils \
+        perl \
+        php php-dev \
+        picocom \
+        pipx \
+        pkgconf \
+        pulseview \
+        python3 python3-dev python3-pip python3-venv \
+        ripgrep \
+        rr \
+        ruby ruby-dev \
+        shellcheck \
+        sigrok-cli \
+        software-properties-common \
+        stlink-tools \
+        strace \
+        texlive texstudio \
+        valgrind \
+        z3 \
+        zlib1g-dev \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
